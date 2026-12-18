@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#050505">
+  <meta name="description" content="Yusuf'tan Ela'ya: Seni çok özledim.">
+  <title>Yusuf'tan Ela'ya — Seni çok özledim</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      background: #050505;
+      color: #f0e7e8;
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      width: 100%;
+      min-width: 280px;
+      min-height: 100%;
+      margin: 0;
+      overflow: hidden;
+      background: #050505;
+    }
+
+    main {
+      display: grid;
+      width: 100%;
+      min-height: 100svh;
+      min-height: 100dvh;
+      place-items: center;
+      overflow: hidden;
+      background: #050505;
+    }
+
+    video,
+    .still {
+      display: block;
+      width: 100vw;
+      height: 100svh;
+      height: 100dvh;
+      object-fit: contain;
+      background: #050505;
+    }
+
+    .still {
+      display: none;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      video {
+        display: none;
+      }
+
+      .still {
+        display: block;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1 class="sr-only">Yusuf'tan Ela'ya — Seni çok özledim.</h1>
+    <video autoplay muted loop playsinline preload="auto"
+           poster="video/lily_bouquet.jpg"
+           aria-label="Koyu zeminde harflerle oluşturulmuş hareketli lilyum ve gül buketi.">
+      <source src="video/lily_bouquet.mp4" type="video/mp4">
+    </video>
+    <img class="still" src="video/lily_bouquet.jpg" alt="">
+  </main>
+</body>
+</html>
